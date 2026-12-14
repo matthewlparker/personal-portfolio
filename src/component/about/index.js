@@ -1,3 +1,4 @@
+import * as bg from '../../lib/backgrounds'
 import React from 'react'
 import Typist from 'react-typist'
 import {connect} from 'react-redux'
@@ -89,15 +90,15 @@ class About extends React.Component{
 
             {this.state.choice === 0 ?
               <Typist startDelay={900} avgTypingDelay={15} stdTypingDelay={0} cursor={{show: false}}>
-                {this.props.background.background === 'https://i.imgur.com/589GAGa.gif'
+                {this.props.background.background === bg.belowDeck
                   ? `Ahoy there, ${name}! A pleasure to meet you. Welcome aboard my ship! You don't get C sick, do you? Well don't worry, I coded this site in JavaScript! Feel free to look around, and ask me any questions you might have.`
-                  : this.props.background.background === 'https://i.imgur.com/XTCAUql.gif'
+                  : this.props.background.background === bg.forest
                     ? `Hi ${name}, it's a pleasure to meet you! So you like exploring the forest too? Well why not explore my site! Feel free to look around, and ask me any questions you might have.`
-                    : this.props.background.background === 'https://i.imgur.com/4KJPU8C.gif'
+                    : this.props.background.background === bg.train
                       ? `Hi ${name}, it's a pleasure to meet you! A golden sunset, an oceanic horizon, and a gentle train trip along the coast. No better time to check out my site! Feel free to look around, and ask me any questions you might have.`
-                      : this.props.background.background === 'https://i.imgur.com/vvTO3np.gif'
+                      : this.props.background.background === bg.waterfalls
                         ? `Hi ${name}, it's a pleasure to meet you! I hope you can hear me over these waterfalls! What an amazing sight. Speaking of sites, have you seen mine? Feel free to look around, and ask me any questions you might have.`
-                        : this.props.background.background === 'https://i.imgur.com/HjStYze.gif'
+                        : this.props.background.background === bg.aboveDeck
                           ? `Hi ${name}, it's a pleasure to meet you! All I ask is a tall ship and a star to steer her by. And that you have a good time visiting my site. Feel free to look around, and ask me any questions you might have!`
                           : `Hi ${name}, it's a pleasure to meet you! Welcome to my site. Feel free to look around, and ask me any questions you might have.`
                 }

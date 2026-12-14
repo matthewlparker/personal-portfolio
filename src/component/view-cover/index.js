@@ -1,3 +1,4 @@
+import * as bg from '../../lib/backgrounds'
 import React from 'react'
 import User from '../user/index.js'
 import {connect} from 'react-redux'
@@ -66,15 +67,15 @@ class ViewCover extends React.Component{
             </div>
             <div className={`dashboard-bar ${dashboardOpen}`} onClick={this.props.handleCover}>
               <div className='hint-text'>
-                {this.props.backgrounds.background === 'https://i.imgur.com/589GAGa.gif'
+                {this.props.backgrounds.background === bg.belowDeck
                   ? `Below deck`
-                  : this.props.backgrounds.background === 'https://i.imgur.com/HjStYze.gif'
+                  : this.props.backgrounds.background === bg.aboveDeck
                     ? `Above deck`
-                    : this.props.backgrounds.background === 'https://i.imgur.com/4KJPU8C.gif'
+                    : this.props.backgrounds.background === bg.train
                       ? `Train`
-                      : this.props.backgrounds.background === 'https://i.imgur.com/vvTO3np.gif'
+                      : this.props.backgrounds.background === bg.waterfalls
                         ? `Waterfalls`
-                        : this.props.backgrounds.background === 'https://i.imgur.com/XTCAUql.gif'
+                        : this.props.backgrounds.background === bg.forest
                           ? `Forest`
                           : ``
                 }

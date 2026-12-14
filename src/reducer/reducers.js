@@ -1,3 +1,4 @@
+import * as bg from '../lib/backgrounds'
 export const coverToggle = (state=false, {type, payload}) => {
   switch(type){
   case 'COVER_TOGGLE': return !state
@@ -34,11 +35,11 @@ export const route = (state='', {type, payload}) => {
 }
 
 const initialState = () => {
-  let backgrounds = ['https://i.imgur.com/HjStYze.gif',
-  'https://i.imgur.com/4KJPU8C.gif',
-  'https://i.imgur.com/XTCAUql.gif',
-  'https://i.imgur.com/vvTO3np.gif',
-  'https://i.imgur.com/589GAGa.gif',]
+  let backgrounds = [bg.aboveDeck,
+  bg.train,
+  bg.forest,
+  bg.waterfalls,
+  bg.belowDeck,]
   let shuffledBackgrounds = shuffle(backgrounds)
   let background = shuffledBackgrounds.pop()
 
