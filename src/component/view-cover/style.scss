@@ -97,7 +97,7 @@
       color: $color-secondary;
     }
   }
-  .name, .developer, .status {
+  .name, .developer, .status, .resume {
     width: auto;
     align-self: center;
     font-size: 1.5em;
@@ -130,6 +130,16 @@
     .status {
       grid-area: 1 / 4 / span 1 / span 1;
       text-align: right;
+    }
+    .resume {
+      grid-area: 1 / 4 / span 1 / span 1;
+      text-align: right;
+      white-space: nowrap;
+      padding-left: 1em;
+      a {
+        display: inline;
+        text-decoration: underline;
+      }
     }
   }
 
@@ -251,7 +261,7 @@
       }
     }
 
-    .name, .developer, .status {
+    .name, .developer, .status, .resume {
       width: auto;
       align-self: center;
       font-size: 1.2em;
@@ -284,6 +294,16 @@
       .status {
         grid-area: 1 / 4 / span 1 / span 1;
         text-align: right;
+      }
+      .resume {
+        grid-area: 1 / 4 / span 1 / span 1;
+        text-align: right;
+        white-space: nowrap;
+        padding-left: 1em;
+        a {
+          display: inline;
+          text-decoration: underline;
+        }
       }
     }
 

@@ -82,6 +82,15 @@ module.exports = {
         ],
       },
       {
+        test: /\.(pdf|docx)$/,
+        use: [
+          {
+            loader: 'file-loader',
+            options: { name: 'resume/[name].[ext]' },
+          },
+        ],
+      },
+      {
         test: /\.(mp3|aac|aiff|wav|flac|m4a|ogg)$/,
         exclude: /\.glyph.svg/,
         use: [

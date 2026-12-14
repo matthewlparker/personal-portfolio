@@ -8,6 +8,8 @@ import {NavLink} from 'react-router-dom'
 import FontAwesome from 'react-fontawesome'
 import * as route from '../../action/route.js'
 import * as viewActions from '../../action/viewActions.js'
+import resumePdf from '../../assets/resumes/Matthew_Parker_Resume.pdf'
+import resumeDocx from '../../assets/resumes/Matthew_Parker_Resume.docx'
 import './style.scss'
 
 import About from '../about/index.js'
@@ -61,8 +63,11 @@ class ViewCover extends React.Component{
               <div className={`developer`}>
                 Developer: React & Full-Stack JavaScript
               </div>
-              <div className={`status`}>
+              {/* <div className={`status`}>
                 Status: Available for hire
+              </div> */}
+              <div className='resume'>
+                Resume: <a href={resumePdf} target='_blank' rel='noopener noreferrer'>PDF</a> | <a href={resumeDocx} download>DOCX</a>
               </div>
             </div>
             <div className={`dashboard-bar ${dashboardOpen}`} onClick={this.props.handleCover}>
